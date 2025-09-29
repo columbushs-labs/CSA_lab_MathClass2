@@ -31,7 +31,7 @@ public class MathPractice2 {
     // 4. Simulate flipping a coin (randomly return "Heads" or "Tails").
     public static String q4() {
         // TODO: Implement
-        int numerator = (int)Math.random() * 100;
+        int numerator = (int) (Math.random() * 100);
         int result = numerator % 2;
 
         if(result == 0){
