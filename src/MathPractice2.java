@@ -13,6 +13,7 @@ public class MathPractice2 {
         int max = 200;
         int range = (max - min);
 
+        
         int randNum = (int)(Math.random()*range + min + 1);
         //                  0.0 - 1 * 100
         return randNum;
