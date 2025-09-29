@@ -2,13 +2,21 @@ public class MathPractice2 {
 
     public static void main(String[] args) {
         // You can test your methods here, e.g.:
-        // System.out.println(q1());
+        System.out.println(q1());
     }
 
     // 1. Generate a random integer between 100 and 200 inclusive.
     public static int q1() {
         // TODO: Implement
-        return 0;
+        
+        int min = 100;
+        int max = 200;
+        int range = (max - min);
+
+        int randNum = (int)(Math.random() * range)+ min +1;
+        //                  0.0 - 1 - 100
+
+        return randNum;
     }
 
     // 2. Use Math.min() to return the smaller of two integers.
