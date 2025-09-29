@@ -17,6 +17,7 @@ public class MathPractice2 {
         int randNum = (int)(Math.random()*range + min + 1);
         //                  0.0 - 1 * 100
         return randNum;
+        //Testing
     }
 
     // 2. Use Math.min() to return the smaller of two integers.
